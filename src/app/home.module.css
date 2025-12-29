@@ -1,0 +1,8 @@
+.lay{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 10px 30px;
+    width: 1024px;
+}

@@ -1,0 +1,40 @@
+.filters {
+  background: #ffffff;
+  padding: 24px;
+  width: 150pxpx;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  height: fit-content;
+}
+
+.heading {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.section h4 {
+  font-size: 12px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.section label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 10px;
+  color: #374151;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.section input {
+  width: 10px;
+  height: 10px;
+  accent-color: #2563eb;
+}

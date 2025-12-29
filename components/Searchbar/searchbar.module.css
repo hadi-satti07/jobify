@@ -1,0 +1,17 @@
+        .SearchBar{
+            width: 100%;
+            outline: none;
+            border: 2px solid #e5e7eb;
+            height: 30px;
+            font-size: 12px;
+            transition: all .2s ease;
+            border-radius: 5px;
+            
+        }
+        .SearchBar:focus{
+            border: 2px solid #2563EB;
+            border-radius: 5px;
+        }
+        .search{
+            position: relative;
+        }

@@ -1,0 +1,77 @@
+.wrapper {
+  padding: 40px 80px;
+  
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+/* Card */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 300px;
+  
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  
+}
+
+/* Text */
+.title {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.company {
+  color: #6b7280;
+  font-size: 10px;
+  margin-bottom: 8px;
+}
+
+/* Badge */
+.badge {
+  display: inline-block;
+  padding: 3px 12px 0px 12px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 12px;
+  border-radius: 999px;
+  margin-bottom: 5px;
+}
+
+/* Salary */
+.salary {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* Link */
+.link {
+  color: #2563eb;
+  font-weight: 300;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wrapper {
+    padding: 20px;
+  }
+}
